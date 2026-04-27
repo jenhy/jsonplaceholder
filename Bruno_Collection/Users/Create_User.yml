@@ -1,0 +1,41 @@
+info:
+  name: 创建用户
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/users"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "name": "Cline AI",
+    "username": "cline",
+    "email": "cline@example.com",
+    "address": {
+      "street": "AI Street",
+      "city": "Virtual City"
+    }
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "201"
+    - expression: res.body.name
+      operator: eq
+      value: "Cline AI"
+
+docs: |
+  ### 创建新用户
+  向 `/users` 发送 POST 请求以录入新用户。
+  
+  **请求体：**
+  包含姓名、用户名、邮箱等。
+  
+  **预期结果：**
+  - 状态码 201
+  - 返回新创建的用户对象

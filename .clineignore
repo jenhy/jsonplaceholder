@@ -1,0 +1,22 @@
+# 版本控制
+.gitignore
+.gitattributes
+.git/
+.github/
+.travis.yml
+
+# 依赖库的锁定版本
+package-lock.json
+
+# 静态前端页面
+public/
+templates/
+
+# 日志、协议、部署脚本和配置
+CHANGELOG.md, LICENSE, Procfile
+
+# 构建脚本
+build.js
+
+# 备份数据
+data.json_bak

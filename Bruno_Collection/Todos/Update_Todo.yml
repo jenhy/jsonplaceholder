@@ -1,0 +1,35 @@
+info:
+  name: 更新待办事项
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/todos/1"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": true
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+    - expression: res.body.completed
+      operator: eq
+      value: true
+
+docs: |
+  ### 更新待办事项状态
+  将指定 ID 的待办事项标记为已完成。
+  
+  **预期结果：**
+  - 状态码 200
+  - `completed` 字段变为 true

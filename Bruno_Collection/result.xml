@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<testsuites>
+  <testsuite name="创建文章" file="Posts\Create_Post.yml" errors="0" failures="1" skipped="0" tests="2" timestamp="2026-04-25T14:08:44.098" hostname="DESKTOP-T0M8NO0" time="1.301">
+    <testcase name="res.status eq 201" status="pass" classname="https://jsonplaceholder.typicode.com/posts" time="0.651"/>
+    <testcase name="res.body.title eq 新文章标题" status="fail" classname="https://jsonplaceholder.typicode.com/posts" time="0.651">
+      <failure type="failure" message="expected undefined to equal '新文章标题'"/>
+    </testcase>
+  </testsuite>
+</testsuites>

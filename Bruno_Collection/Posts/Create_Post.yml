@@ -1,0 +1,39 @@
+info:
+  name: 创建文章
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/posts"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "userId": 1,
+    "title": "新文章标题",
+    "body": "这是一段测试内容"
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "201"
+    - expression: res.body.title
+      operator: eq
+      value: "新文章标题"
+
+docs: |
+  ### 创建一篇新文章
+  向 `/posts` 发送 POST 请求以创建新资源。
+  
+  **请求体：**
+  - `userId`: 用户 ID
+  - `title`: 标题
+  - `body`: 内容
+  
+  **预期结果：**
+  - 状态码 201 (Created)
+  - 返回新创建的对象，包含生成的 ID

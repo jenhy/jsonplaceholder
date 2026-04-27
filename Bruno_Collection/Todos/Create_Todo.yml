@@ -1,0 +1,33 @@
+info:
+  name: 创建待办事项
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/todos"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "userId": 1,
+    "title": "完成 Bruno 集合编写",
+    "completed": false
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "201"
+    - expression: res.body.title
+      operator: eq
+      value: "完成 Bruno 集合编写"
+
+docs: |
+  ### 新建待办事项
+  
+  **预期结果：**
+  - 状态码 201
+  - 返回包含新 ID 的对象

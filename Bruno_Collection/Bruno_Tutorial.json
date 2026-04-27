@@ -1,0 +1,637 @@
+{
+  "version": "1",
+  "name": "Bruno_Tutorial",
+  "items": [
+    {
+      "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts",
+      "name": "Posts",
+      "filename": "Posts",
+      "seq": 1,
+      "collapsed": true,
+      "type": "folder",
+      "items": [
+        {
+          "name": "创建文章",
+          "type": "http",
+          "seq": 3,
+          "tags": [],
+          "request": {
+            "method": "post",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Create_Post.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts/Create_Post.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0006961822509765625,
+          "depth": 2
+        },
+        {
+          "name": "删除文章",
+          "type": "http",
+          "seq": 5,
+          "tags": [],
+          "request": {
+            "method": "delete",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Delete_Post.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts/Delete_Post.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0003757476806640625,
+          "depth": 2
+        },
+        {
+          "name": "获取单篇文章",
+          "type": "http",
+          "seq": 2,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Get_Post.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts/Get_Post.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0005903244018554688,
+          "depth": 2
+        },
+        {
+          "name": "获取所有文章",
+          "type": "http",
+          "seq": 1,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "List_Posts.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts/List_Posts.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000446319580078125,
+          "depth": 2
+        },
+        {
+          "name": "更新文章",
+          "type": "http",
+          "seq": 4,
+          "tags": [],
+          "request": {
+            "method": "put",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Update_Post.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Posts/Update_Post.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0006656646728515625,
+          "depth": 2
+        }
+      ],
+      "depth": 1,
+      "root": {
+        "meta": {
+          "name": "Posts",
+          "seq": 1
+        },
+        "request": {
+          "headers": [],
+          "auth": {
+            "mode": "none",
+            "awsv4": null,
+            "basic": null,
+            "bearer": null,
+            "digest": null,
+            "ntlm": null,
+            "oauth2": null,
+            "wsse": null,
+            "apikey": null
+          },
+          "script": {
+            "req": null,
+            "res": null
+          },
+          "vars": {
+            "req": [],
+            "res": []
+          },
+          "tests": null
+        },
+        "docs": null
+      }
+    },
+    {
+      "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos",
+      "name": "Todos",
+      "filename": "Todos",
+      "seq": 2,
+      "collapsed": true,
+      "type": "folder",
+      "items": [
+        {
+          "name": "创建待办事项",
+          "type": "http",
+          "seq": 3,
+          "tags": [],
+          "request": {
+            "method": "post",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Create_Todo.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos/Create_Todo.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000537872314453125,
+          "depth": 2
+        },
+        {
+          "name": "删除待办事项",
+          "type": "http",
+          "seq": 5,
+          "tags": [],
+          "request": {
+            "method": "delete",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Delete_Todo.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos/Delete_Todo.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0003261566162109375,
+          "depth": 2
+        },
+        {
+          "name": "获取单个待办事项",
+          "type": "http",
+          "seq": 2,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Get_Todo.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos/Get_Todo.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000560760498046875,
+          "depth": 2
+        },
+        {
+          "name": "获取所有待办事项",
+          "type": "http",
+          "seq": 1,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "List_Todos.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos/List_Todos.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.00043773651123046875,
+          "depth": 2
+        },
+        {
+          "name": "更新待办事项",
+          "type": "http",
+          "seq": 4,
+          "tags": [],
+          "request": {
+            "method": "put",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Update_Todo.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Todos/Update_Todo.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000583648681640625,
+          "depth": 2
+        }
+      ],
+      "depth": 1,
+      "root": {
+        "meta": {
+          "name": "Todos",
+          "seq": 2
+        },
+        "request": {
+          "headers": [],
+          "auth": {
+            "mode": "none",
+            "awsv4": null,
+            "basic": null,
+            "bearer": null,
+            "digest": null,
+            "ntlm": null,
+            "oauth2": null,
+            "wsse": null,
+            "apikey": null
+          },
+          "script": {
+            "req": null,
+            "res": null
+          },
+          "vars": {
+            "req": [],
+            "res": []
+          },
+          "tests": null
+        },
+        "docs": null
+      }
+    },
+    {
+      "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users",
+      "name": "Users",
+      "filename": "Users",
+      "seq": 3,
+      "collapsed": true,
+      "type": "folder",
+      "items": [
+        {
+          "name": "创建用户",
+          "type": "http",
+          "seq": 3,
+          "tags": [],
+          "request": {
+            "method": "post",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Create_User.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users/Create_User.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000713348388671875,
+          "depth": 2
+        },
+        {
+          "name": "删除用户",
+          "type": "http",
+          "seq": 5,
+          "tags": [],
+          "request": {
+            "method": "delete",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Delete_User.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users/Delete_User.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0003204345703125,
+          "depth": 2
+        },
+        {
+          "name": "获取单个用户",
+          "type": "http",
+          "seq": 2,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Get_User.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users/Get_User.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0005979537963867188,
+          "depth": 2
+        },
+        {
+          "name": "获取所有用户",
+          "type": "http",
+          "seq": 1,
+          "tags": [],
+          "request": {
+            "method": "get",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "List_Users.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users/List_Users.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.000446319580078125,
+          "depth": 2
+        },
+        {
+          "name": "更新用户",
+          "type": "http",
+          "seq": 4,
+          "tags": [],
+          "request": {
+            "method": "put",
+            "url": "",
+            "params": [],
+            "headers": [],
+            "auth": {
+              "mode": "none"
+            },
+            "body": {
+              "mode": "none"
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": ""
+          },
+          "settings": {},
+          "filename": "Update_User.yml",
+          "pathname": "c:/Users/Jenhy/OneDrive/ai-workspace/jsonplaceholder/Bruno_Collection/Users/Update_User.yml",
+          "draft": null,
+          "partial": true,
+          "loading": false,
+          "size": 0.0006132125854492188,
+          "depth": 2
+        }
+      ],
+      "depth": 1,
+      "root": {
+        "meta": {
+          "name": "Users",
+          "seq": 3
+        },
+        "request": {
+          "headers": [],
+          "auth": {
+            "mode": "none",
+            "awsv4": null,
+            "basic": null,
+            "bearer": null,
+            "digest": null,
+            "ntlm": null,
+            "oauth2": null,
+            "wsse": null,
+            "apikey": null
+          },
+          "script": {
+            "req": null,
+            "res": null
+          },
+          "vars": {
+            "req": [],
+            "res": []
+          },
+          "tests": null
+        },
+        "docs": null
+      }
+    }
+  ],
+  "environments": [],
+  "runtimeVariables": {},
+  "brunoConfig": {
+    "opencollection": "1.0.0",
+    "name": "Bruno_Tutorial",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ],
+    "proxy": {
+      "inherit": true,
+      "config": {
+        "protocol": "http",
+        "hostname": "",
+        "port": "",
+        "auth": {
+          "username": "",
+          "password": ""
+        },
+        "bypassProxy": ""
+      }
+    }
+  },
+  "securityConfig": {
+    "jsSandboxMode": "safe"
+  },
+  "settingsSelectedTab": "overview",
+  "folderLevelSettingsSelectedTab": {},
+  "allTags": [],
+  "format": "yml",
+  "importedAt": 1777115506136,
+  "lastAction": null,
+  "root": {
+    "meta": null,
+    "request": null,
+    "docs": null
+  },
+  "isLoading": false,
+  "globalEnvironmentVariables": {},
+  "globalEnvSecrets": [],
+  "exportedAt": "2026-04-25T11:11:50.652Z",
+  "exportedUsing": "Bruno VS Code Extension"
+}

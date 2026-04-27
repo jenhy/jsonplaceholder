@@ -1,0 +1,38 @@
+info:
+  name: 更新文章
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/posts/34"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "id": 34,
+    "userId": 1,
+    "title": "已更新的标题",
+    "body": "内容也已经更新了"
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+    - expression: res.body.title
+      operator: eq
+      value: "已更新的标题"
+
+docs: |
+  ### 更新现有文章
+  使用 PUT 方法更新指定 ID 的文章全部信息。
+  
+  **请求体：**
+  包含所有必要的文章字段。
+  
+  **预期结果：**
+  - 状态码 200
+  - 返回更新后的对象

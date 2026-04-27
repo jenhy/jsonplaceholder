@@ -1,0 +1,22 @@
+info:
+  name: 删除文章
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/posts/34"
+  auth: inherit
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+
+docs: |
+  ### 删除指定文章
+  根据 ID 删除文章。
+  
+  **预期结果：**
+  - 状态码 200 (json-server 在删除成功时通常返回 200 或 204)

@@ -1,0 +1,26 @@
+info:
+  name: 获取所有待办事项
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/todos"
+  auth: inherit
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+    - expression: res.body
+      operator: isArray
+      value: true
+
+docs: |
+  ### 获取待办事项列表
+  获取系统中所有的待办事项。
+  
+  **预期结果：**
+  - 状态码 200
+  - 返回一个数组

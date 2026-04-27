@@ -1,0 +1,32 @@
+info:
+  name: 获取单个用户
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/users/1"
+  auth: inherit
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+    - expression: res.body.id
+      operator: eq
+      value: 1
+    - expression: res.body.username
+      operator: eq
+      value: "Bret"
+
+docs: |
+  ### 获取指定 ID 的用户
+  根据 ID 获取用户详细资料。
+  
+  **参数：**
+  - `id`: 用户唯一标识（此处测试 ID 为 1）
+  
+  **预期结果：**
+  - 状态码 200
+  - 返回用户对象，且 username 匹配

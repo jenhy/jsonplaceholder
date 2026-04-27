@@ -1,0 +1,22 @@
+info:
+  name: 删除待办事项
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/todos/1"
+  auth: inherit
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+
+docs: |
+  ### 删除待办事项
+  根据 ID 移除任务。
+  
+  **预期结果：**
+  - 状态码 200

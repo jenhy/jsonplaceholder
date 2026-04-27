@@ -1,0 +1,35 @@
+info:
+  name: 更新用户
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/users/1"
+  auth: inherit
+  body: json
+
+body:json: |
+  {
+    "id": 1,
+    "name": "Leanne Graham Updated",
+    "username": "Bret",
+    "email": "Sincere@april.biz"
+  }
+
+runtime:
+  assertions:
+    - expression: res.status
+      operator: eq
+      value: "200"
+    - expression: res.body.name
+      operator: eq
+      value: "Leanne Graham Updated"
+
+docs: |
+  ### 更新用户信息
+  使用 PUT 方法全量更新指定 ID 的用户信息。
+  
+  **预期结果：**
+  - 状态码 200
+  - 返回修改后的用户信息

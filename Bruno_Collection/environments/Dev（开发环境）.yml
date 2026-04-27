@@ -1,0 +1,4 @@
+name: Dev（开发环境）
+variables:
+  - name: baseUrl
+    value: https://jsonplaceholder.typicode.com
